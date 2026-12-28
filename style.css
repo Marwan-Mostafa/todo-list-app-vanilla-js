@@ -180,3 +180,33 @@ ul li span:hover {
 #clear-all:hover {
     background: #222;
 }
+/* Small screens: let the input and the filter buttons shrink */
+input {
+    min-width: 0;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 20px 12px;
+    }
+
+    .todo-app {
+        margin: 20px auto;
+        padding: 30px 18px;
+    }
+
+    .row button {
+        width: auto;
+        padding: 14px 24px;
+    }
+
+    .filters {
+        gap: 6px;
+    }
+
+    .filters button {
+        width: auto;
+        padding: 12px 6px;
+        font-size: 13px;
+    }
+}
